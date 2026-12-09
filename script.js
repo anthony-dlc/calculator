@@ -13,3 +13,7 @@ const multiply = function (a, b) {
 const divide = function (a, b) {
   return a / b;
 };
+
+let firstNumber = 0;
+let secondNumber = 0;
+let operator;
