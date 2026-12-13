@@ -15,32 +15,35 @@
   </head>
   <body>
     <div class="calculator-container">
-      <div class="display"></div>
+      <div class="display">
+        <div class="small-operation"></div>
+        <div class="big-operation"></div>
+      </div>
       <div class="buttons-container">
         <button class="back">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-            <title>arrow-left</title>
+            <title>back</title>
             <path
               d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
             />
           </svg>
         </button>
         <button class="clear">AC</button>
-        <button value="7">7</button>
-        <button value="8">8</button>
-        <button value="9">9</button>
-        <button value="*" class="operators-btn color-y">x</button>
-        <button value="4">4</button>
-        <button value="5">5</button>
-        <button value="6">6</button>
+        <button value="7" class="numbers">7</button>
+        <button value="8" class="numbers">8</button>
+        <button value="9" class="numbers">9</button>
+        <button value="x" class="operators-btn color-y">x</button>
+        <button value="4" class="numbers">4</button>
+        <button value="5" class="numbers">5</button>
+        <button value="6" class="numbers">6</button>
         <button value="/" class="operators-btn color-y">/</button>
-        <button value="1">1</button>
-        <button value="2">2</button>
-        <button value="3">3</button>
+        <button value="1" class="numbers">1</button>
+        <button value="2" class="numbers">2</button>
+        <button value="3" class="numbers">3</button>
         <button value="-" class="operators-btn color-y">-</button>
-        <button value="0">0</button>
+        <button value="0" class="numbers">0</button>
         <button value=".">.</button>
-        <button value="=" class="color-y">=</button>
+        <button value="=" class="color-y total-btn">=</button>
         <button value="+" class="operators-btn color-y">+</button>
       </div>
     </div>

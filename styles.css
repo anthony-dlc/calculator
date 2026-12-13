@@ -12,11 +12,20 @@
   height: 100vh;
 }
 
+.small-operation {
+  color: #f5f5f5;
+  position: absolute;
+  font-size: 24px;
+  top: 8px;
+  right: 48x;
+}
+
 body {
   background-color: #121212;
 }
 
 .display {
+  position: relative;
   background-color: #121212;
   height: 25%;
   font-size: 48px;

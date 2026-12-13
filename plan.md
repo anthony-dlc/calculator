@@ -15,7 +15,7 @@
 
 3. ✅Create a new function `operate` that takes an operator and two numbers and then calls one of the above functions on the numbers.
 
-4. Create a basic HTML calculator with buttons for each digit and operator (including `=`).
+4. ✅Create a basic HTML calculator with buttons for each digit and operator (including `=`).
    - Don't worry about making them functional just yet.
    - There should also be a display for the calculator. Go ahead and fill it with some dummy numbers so it looks correct.
    - Add a "clear" button.
