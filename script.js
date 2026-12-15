@@ -67,7 +67,6 @@ for (const op of operatorsBtn) {
     if (firstNumber.length !== 0) {
       operator = op.value;
       displayOperation();
-      console.log(operator);
     }
   });
 }
